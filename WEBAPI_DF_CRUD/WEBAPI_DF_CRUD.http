@@ -1,0 +1,6 @@
+@WEBAPI_DF_CRUD_HostAddress = http://localhost:5134
+
+GET {{WEBAPI_DF_CRUD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
